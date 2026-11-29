@@ -6,6 +6,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Join the GitHub Skills activity to learn coding and collaboration skills
 
 ## Getting Started
 
